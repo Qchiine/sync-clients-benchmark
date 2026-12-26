@@ -1,0 +1,29 @@
+[
+  {
+    "discovery": "eureka",
+    "technique": "rest",
+    "vus": 100,
+    "cpuMoyenPct": 16.3,
+    "ramMoyenneMb": 1624,
+    "ramMaxMb": 1678,
+    "coeurs": 16
+  },
+  {
+    "discovery": "eureka",
+    "technique": "feign",
+    "vus": 100,
+    "cpuMoyenPct": 11.8,
+    "ramMoyenneMb": 1630,
+    "ramMaxMb": 1689,
+    "coeurs": 16
+  },
+  {
+    "discovery": "eureka",
+    "technique": "webclient",
+    "vus": 100,
+    "cpuMoyenPct": 12.8,
+    "ramMoyenneMb": 1674,
+    "ramMaxMb": 1741,
+    "coeurs": 16
+  }
+]

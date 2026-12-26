@@ -1,0 +1,31 @@
+# Profil "consul"
+#
+# Deux adresses differentes, volontairement :
+#  - hostname          = 127.0.0.1            : adresse a laquelle les AUTRES services
+#                                              (JVM sur la machine hote) joignent ce service
+#  - health-check-url  = host.docker.internal : adresse par laquelle le CONTENEUR Consul
+#                                              verifie que le service est vivant
+# Utiliser la meme valeur pour les deux casse forcement l'un des deux cotes.
+eureka:
+  client:
+    enabled: false
+    register-with-eureka: false
+    fetch-registry: false
+
+spring:
+  cloud:
+    consul:
+      enabled: true
+      host: ${CONSUL_HOST:localhost}
+      port: ${CONSUL_PORT:8500}
+      discovery:
+        enabled: true
+        service-name: SERVICE-VOITURE
+        instance-id: SERVICE-VOITURE:${server.port}
+        hostname: 127.0.0.1
+        health-check-url: http://host.docker.internal:${server.port}/actuator/health
+        health-check-interval: 5s
+        health-check-timeout: 3s
+        health-check-critical-timeout: 90s
+        register-health-check: true
+        prefer-ip-address: false

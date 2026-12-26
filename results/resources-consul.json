@@ -1,0 +1,23 @@
+[
+  {
+    "discovery": "consul",
+    "technique": "rest",
+    "vus": 100,
+    "ramMaxMbJvm": 427,
+    "echantillons": 30
+  },
+  {
+    "discovery": "consul",
+    "technique": "feign",
+    "vus": 100,
+    "ramMaxMbJvm": 431,
+    "echantillons": 30
+  },
+  {
+    "discovery": "consul",
+    "technique": "webclient",
+    "vus": 100,
+    "ramMaxMbJvm": 430,
+    "echantillons": 30
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "discovery": "consul",
+    "technique": "rest",
+    "vus": 100,
+    "cpuMoyenPct": 11.9,
+    "ramMoyenneMb": 1097,
+    "ramMaxMb": 1143,
+    "coeurs": 16
+  },
+  {
+    "discovery": "consul",
+    "technique": "feign",
+    "vus": 100,
+    "cpuMoyenPct": 13.5,
+    "ramMoyenneMb": 1022,
+    "ramMaxMb": 1079,
+    "coeurs": 16
+  },
+  {
+    "discovery": "consul",
+    "technique": "webclient",
+    "vus": 100,
+    "cpuMoyenPct": 12,
+    "ramMoyenneMb": 1000,
+    "ramMaxMb": 1011,
+    "coeurs": 16
+  }
+]
